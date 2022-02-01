@@ -3,6 +3,8 @@ Stylus XR-Quick Start
 Congratulations on your Stylus XR purchase! 
 This Quick Start Guide will help you set up Stylus XR.
 
+
+
 1.	Unboxing & Charging
 Unbox your Stylus XR and make sure that Stylus XR and the head-mounted tracking unit (HMU) for Microsoft HoloLens 2 are both charged.
 
